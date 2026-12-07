@@ -2,7 +2,21 @@ import { Project, ProjectCard } from "./ProjectCard";
 
 const publications: Project[] = [
   {
-    title: "biniLasso: Automated Cut-Point Detection",
+    title: "biniLasso: Sparse Cumulative Binarization",
+    description:
+      "A new statistical method (biniLasso and its sparse variant) that detects multiple cut-points per feature in high-dimensional survival (Cox) and GLM models through cumulative binarization with L1 penalization. Faster than the binacox benchmark in simulations, with better risk prediction on three TCGA cancer genomic datasets (breast, glioblastoma, kidney).",
+    tags: ["Python", "R", "Lasso", "Cox Model", "High-dimensional Data"],
+    notebook: "README.md",
+    repo: "ab-sa/biniLasso-paper",
+    label: "Statistical Methodology",
+    highlight: "Accepted in Statistical Methods in Medical Research",
+    githubUrl: "https://github.com/ab-sa/biniLasso-paper",
+    papers: [
+      { label: "SMMR (accepted)", url: "https://arxiv.org/abs/2503.16687" },
+    ],
+  },
+  {
+    title: "biniLasso Applied: Anticoagulant Adherence",
     description:
       "A Lasso-based machine learning method that automatically detects optimal cut-points in high-dimensional survival data. Applied to population administrative data to redefine adherence thresholds for oral anticoagulants, replacing rigid consensus guidelines with data-driven risk zones.",
     tags: ["Python", "R", "Lasso", "Survival Analysis"],
@@ -13,7 +27,6 @@ const publications: Project[] = [
     githubUrl: "https://github.com/ab-sa/biniLasso-paper",
     papers: [
       { label: "JTH 2026", url: "https://pubmed.ncbi.nlm.nih.gov/41224177/" },
-      { label: "arXiv Preprint", url: "https://arxiv.org/abs/2503.16687" },
     ],
   },
   {
@@ -99,6 +112,7 @@ const otherWork: Project[] = [
 ];
 
 const selected = [
+  { journal: "Statistical Methods in Medical Research", count: 1, url: "https://arxiv.org/abs/2503.16687" },
   { journal: "Journal of the American Heart Association", count: 2, url: "https://doi.org/10.1161/JAHA.124.035639" },
   { journal: "Journal of Thrombosis and Haemostasis", count: 1, url: "https://pubmed.ncbi.nlm.nih.gov/41224177/" },
   { journal: "Pharmacotherapy", count: 1, url: "https://doi.org/10.1002/phar.70047" },
