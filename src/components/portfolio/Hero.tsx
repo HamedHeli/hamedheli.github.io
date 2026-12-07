@@ -21,6 +21,7 @@ export const Hero = ({ githubUser }: { githubUser: string }) => {
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground md:text-xl">
             Peer-reviewed publications in{" "}
+            <span className="text-foreground/80 font-medium">Statistical Methods in Medical Research</span>,{" "}
             <span className="text-foreground/80 font-medium">JAHA</span>,{" "}
             <span className="text-foreground/80 font-medium">Journal of Thrombosis and Haemostasis</span>,{" "}
             <span className="text-foreground/80 font-medium">Pharmacotherapy</span> and{" "}
